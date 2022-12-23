@@ -1,5 +1,3 @@
-Training Goals
-
 1. Build a pipeline (done 12/22/22)
 2. Build automated tests (done 12/22/22)
 3. Deploy / Promote Code
