@@ -9,6 +9,7 @@ The goal of the functionality is to allow for a configurable way to:
 Notes:
 
 * Need to be able to reference an 'actual' model
-* Need to be able to reference a 'source' model
+* Need to be able to reference an 'expected' model
 * Need to be able to input a list of columns for comparison
+* Need to be able to input a filter expression
 * Need a baseline query for the comparison
