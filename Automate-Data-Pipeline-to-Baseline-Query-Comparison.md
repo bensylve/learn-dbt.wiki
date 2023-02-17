@@ -5,3 +5,10 @@ The goal of the functionality is to allow for a configurable way to:
 1. Automatically compare all or a subset of rows that result from a data pipeline to a baseline query.
 2. Include all or a subset of columns in that comparison.
 3. Summarize the results in a meaningful way.
+
+Notes:
+
+* Need to be able to reference an 'actual' model
+* Need to be able to reference a 'source' model
+* Need to be able to input a list of columns for comparison
+* Need a baseline query for the comparison
